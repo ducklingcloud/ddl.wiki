@@ -1,8 +1,8 @@
-# 新版本
+## 新版本
 
 新版的DDL（v4.5）便于小团队甚至个人在本地部署使用，极大地简化了安装和管理。纯Java，只需要JRE 8环境。
 
-# 安装包
+## 安装包
 
 - [标准版](https://github.com/ducklingcloud/ddl/releases/download/v4.5-alpha.1/d4-202203182241.zip)  (zip, ~40M)
 
